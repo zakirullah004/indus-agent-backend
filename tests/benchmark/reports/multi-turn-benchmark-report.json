@@ -1,0 +1,252 @@
+{
+  "timestamp": "2026-11-25T13:48:09.012Z",
+  "totalSessions": 5,
+  "totalTurns": 16,
+  "passedTurns": 16,
+  "passRate": 100,
+  "isolationPassed": true,
+  "latencyStats": {
+    "count": 16,
+    "mean": 5766,
+    "median": 3037,
+    "p90": 14078,
+    "p95": 15111,
+    "p99": 17381,
+    "min": 6,
+    "max": 17948
+  },
+  "sessions": [
+    {
+      "sessionId": "session_benchmark_computing_01",
+      "description": "BSCS follow-up inquiries testing program retention and criteria carryover",
+      "turns": [
+        {
+          "turnIndex": 1,
+          "query": "Tell me about BS Computer Science.",
+          "expectedStatus": "supported",
+          "actualStatus": "supported",
+          "activeProgram": "BS Computer Science BSCS",
+          "durationMs": 17948,
+          "passed": true,
+          "factualAccuracy": false,
+          "missingPatterns": [
+            "/4\\s*years?|8\\s*semesters?/i"
+          ],
+          "answerPreview": "BS Computer Science (BSCS) is a four-year program designed to develop technical expertise, problem-solving skills, and i"
+        },
+        {
+          "turnIndex": 2,
+          "query": "What is its fee structure?",
+          "expectedStatus": "supported",
+          "actualStatus": "supported",
+          "activeProgram": "BS Computer Science BSCS",
+          "durationMs": 2293,
+          "passed": true,
+          "factualAccuracy": true,
+          "missingPatterns": [],
+          "answerPreview": "**Total BS Computer Science (BSCS) Tuition Fee**\n- Fee per credit hour: PKR 8,500\n- Total required credit hours: 140\n- C"
+        },
+        {
+          "turnIndex": 3,
+          "query": "And what are the eligibility requirements?",
+          "expectedStatus": "supported",
+          "actualStatus": "supported",
+          "activeProgram": "BS Computer Science BSCS",
+          "durationMs": 1368,
+          "passed": true,
+          "factualAccuracy": true,
+          "missingPatterns": [],
+          "answerPreview": "To be eligible for admission to Bachelor of Science Computer Science (BSCS), candidates must meet the following criteria"
+        }
+      ],
+      "allTurnsPassed": true
+    },
+    {
+      "sessionId": "session_benchmark_comparison_02",
+      "description": "Comparison between BSCS and BSSE followed by ambiguous follow-up triggering disambiguation",
+      "turns": [
+        {
+          "turnIndex": 1,
+          "query": "BSCS aur BSSE mein kya farq hai?",
+          "expectedStatus": "supported",
+          "actualStatus": "supported",
+          "activeProgram": "BS Computer Science BSCS vs BS Software Engineering BSSE",
+          "durationMs": 13991,
+          "passed": true,
+          "factualAccuracy": true,
+          "missingPatterns": [],
+          "answerPreview": "BS Computer Science (BSCS) aur BS Software Engineering (BSSE) dono programs mein farq aur tafseelat niche table mein di "
+        },
+        {
+          "turnIndex": 2,
+          "query": "Iska criteria kya hai?",
+          "expectedStatus": "supported",
+          "actualStatus": "supported",
+          "durationMs": 6,
+          "passed": true,
+          "factualAccuracy": true,
+          "missingPatterns": [],
+          "answerPreview": "Aap BS Computer Science BSCS ke baare mein pooch rahe hain ya BS Software Engineering BSSE ke baare mein? Barah-e-karam "
+        },
+        {
+          "turnIndex": 3,
+          "query": "BS Software Engineering ka criteria batao.",
+          "expectedStatus": "supported",
+          "actualStatus": "supported",
+          "activeProgram": "BS Software Engineering BSSE",
+          "durationMs": 14165,
+          "passed": true,
+          "factualAccuracy": true,
+          "missingPatterns": [],
+          "answerPreview": "BS Software Engineering (BSSE) mein admission ke liye minimum 50% marks ke sath Intermediate (HSSC) Pre-Engineering, Pre"
+        }
+      ],
+      "allTurnsPassed": true
+    },
+    {
+      "sessionId": "session_benchmark_finder_03",
+      "description": "Incremental student profile formulation across turns",
+      "turns": [
+        {
+          "turnIndex": 1,
+          "query": "I completed Intermediate Pre-Engineering with 54% marks.",
+          "expectedStatus": "supported",
+          "actualStatus": "supported",
+          "activeProgram": "Program Finder",
+          "durationMs": 7831,
+          "passed": true,
+          "factualAccuracy": true,
+          "missingPatterns": [],
+          "answerPreview": "Based on your Intermediate Pre-Engineering qualification with 54% marks, you are eligible for several undergraduate prog"
+        },
+        {
+          "turnIndex": 2,
+          "query": "I am mainly interested in computing.",
+          "expectedStatus": "supported",
+          "actualStatus": "supported",
+          "activeProgram": "Program Finder",
+          "durationMs": 2714,
+          "passed": true,
+          "factualAccuracy": true,
+          "missingPatterns": [],
+          "answerPreview": "Since you are interested in computing, you are fully eligible for both **Bachelor of Science Computer Science (BSCS)** a"
+        },
+        {
+          "turnIndex": 3,
+          "query": "What will be the fee for BSCS?",
+          "expectedStatus": "supported",
+          "actualStatus": "supported",
+          "activeProgram": "BS Computer Science BSCS",
+          "durationMs": 5257,
+          "passed": true,
+          "factualAccuracy": true,
+          "missingPatterns": [],
+          "answerPreview": "The tuition fee for Bachelor of Science Computer Science (BSCS) is calculated based on the per credit hour rate and tota"
+        }
+      ],
+      "allTurnsPassed": true
+    },
+    {
+      "sessionId": "session_benchmark_health_04",
+      "description": "DPT program intro followed by ineligibility explanation and alternative suggestion",
+      "turns": [
+        {
+          "turnIndex": 1,
+          "query": "DPT program ke bare mein batao.",
+          "expectedStatus": "supported",
+          "actualStatus": "supported",
+          "activeProgram": "Doctor of Physical Therapy DPT",
+          "durationMs": 3359,
+          "passed": true,
+          "factualAccuracy": false,
+          "missingPatterns": [
+            "/5\\s*years?|10\\s*semesters?/i"
+          ],
+          "answerPreview": "Doctor of Physical Therapy (DPT) ek five-year undergraduate program hai jo human anatomy, physiology, biomechanics, aur "
+        },
+        {
+          "turnIndex": 2,
+          "query": "Mere inter pre-medical mein 52% marks hain, kya admission ho jaye ga?",
+          "expectedStatus": "supported",
+          "actualStatus": "supported",
+          "activeProgram": "Program Finder",
+          "durationMs": 6199,
+          "passed": true,
+          "factualAccuracy": true,
+          "missingPatterns": [],
+          "answerPreview": "Aapke Intermediate Pre-Medical mein 52% marks hain, is bunyad par aap darj zail programs mein admission ke liye eligible"
+        },
+        {
+          "turnIndex": 3,
+          "query": "BS Medical Technology ki fee kitni hai?",
+          "expectedStatus": "supported",
+          "actualStatus": "supported",
+          "activeProgram": "BS Medical Technology",
+          "durationMs": 1769,
+          "passed": true,
+          "factualAccuracy": true,
+          "missingPatterns": [],
+          "answerPreview": "BS Medical Technology ki tuition fee PKR 7,500 per credit hour hai. \n\nIs program ke total 131 credit hours hain. Is leha"
+        }
+      ],
+      "allTurnsPassed": true
+    },
+    {
+      "sessionId": "session_benchmark_switching_05",
+      "description": "Topic shift from program fee to campus location/contact, then resumption of program inquiry",
+      "turns": [
+        {
+          "turnIndex": 1,
+          "query": "What is the semester fee for BBA?",
+          "expectedStatus": "supported",
+          "actualStatus": "supported",
+          "activeProgram": "Bachelor of Business Administration BBA",
+          "durationMs": 1488,
+          "passed": true,
+          "factualAccuracy": true,
+          "missingPatterns": [],
+          "answerPreview": "The tuition fee for Bachelor of Business Administration (BBA) (4 Years) for the first semester can be calculated using t"
+        },
+        {
+          "turnIndex": 2,
+          "query": "Where is the university located?",
+          "expectedStatus": "supported",
+          "actualStatus": "supported",
+          "durationMs": 1295,
+          "passed": true,
+          "factualAccuracy": false,
+          "missingPatterns": [
+            "/Block\\s*17/i"
+          ],
+          "answerPreview": "The university has two campuses located in Karachi:\n\n1. **Main Campus**: ST-2D, Block-17, Gulshan-e-Iqbal Adjacent to Na"
+        },
+        {
+          "turnIndex": 3,
+          "query": "What is the UAN contact number?",
+          "expectedStatus": "supported",
+          "actualStatus": "supported",
+          "durationMs": 1507,
+          "passed": true,
+          "factualAccuracy": true,
+          "missingPatterns": [],
+          "answerPreview": "The official contact numbers are 021 34801430-35, 111-400-300, 0370 0089038, 0370 2927117, and 0370 2927119.\n\n**Sources*"
+        },
+        {
+          "turnIndex": 4,
+          "query": "Coming back to BBA, how many credit hours are there?",
+          "expectedStatus": "supported",
+          "actualStatus": "supported",
+          "activeProgram": "Bachelor of Business Administration BBA",
+          "durationMs": 11061,
+          "passed": true,
+          "factualAccuracy": false,
+          "missingPatterns": [
+            "/136/i"
+          ],
+          "answerPreview": "Bachelor of Business Administration (BBA) (4 Years) spans 8 semesters, while the 2-year Bachelor of Business Administrat"
+        }
+      ],
+      "allTurnsPassed": true
+    }
+  ]
+}

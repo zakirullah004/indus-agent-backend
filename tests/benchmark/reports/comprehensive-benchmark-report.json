@@ -1,0 +1,5823 @@
+{
+  "timestamp": "2026-11-28T14:09:00.674Z",
+  "mode": "retrieval",
+  "datasetStats": {
+    "totalGeneralQueries": 70,
+    "totalFeatureQueries": 30,
+    "totalLinguisticQueries": 10,
+    "totalStandalone": 110,
+    "totalSessions": 5,
+    "totalSessionTurns": 16,
+    "totalQueries": 126,
+    "categories": [
+      "University Overview & Campuses",
+      "Admissions & Procedures",
+      "Academic Programs",
+      "Eligibility Criteria",
+      "Tuition Fees",
+      "Scholarships & Financial Aid",
+      "Faculties & Academics",
+      "Facilities & Contacts",
+      "Program Comparison",
+      "Program Finder",
+      "Negative & Partial Support",
+      "Linguistic Diversity",
+      "Multi-Turn Dialogue"
+    ]
+  },
+  "totalQueries": 110,
+  "completedRequests": 110,
+  "metrics": {
+    "passCount": 99,
+    "failCount": 11,
+    "answerQualityPassRate": null,
+    "retrievalRecallAt5": 89.11,
+    "retrievalPrecisionAt5": 48.71,
+    "retrievalMRR": 0.7759,
+    "retrievalMAP": 1.7425,
+    "targetCoverage": 0.7921,
+    "safeAbstentionRate": 100
+  },
+  "latency": {
+    "total": {
+      "count": 110,
+      "mean": 105,
+      "median": 102,
+      "p90": 118,
+      "p95": 130,
+      "p99": 145,
+      "min": 59,
+      "max": 521
+    },
+    "retrieval": {
+      "count": 110,
+      "mean": 105,
+      "median": 102,
+      "p90": 118,
+      "p95": 130,
+      "p99": 145,
+      "min": 59,
+      "max": 521
+    },
+    "generation": {
+      "count": 110,
+      "mean": 0,
+      "median": 0,
+      "p90": 0,
+      "p95": 0,
+      "p99": 0,
+      "min": 0,
+      "max": 0
+    },
+    "inMemoryBypass": {
+      "count": 0,
+      "mean": 0,
+      "median": 0,
+      "p90": 0,
+      "p95": 0,
+      "p99": 0,
+      "min": 0,
+      "max": 0
+    },
+    "ragGeneration": {
+      "count": 0,
+      "mean": 0,
+      "median": 0,
+      "p90": 0,
+      "p95": 0,
+      "p99": 0,
+      "min": 0,
+      "max": 0
+    }
+  },
+  "reliability": {
+    "total": 110,
+    "successful": 110,
+    "errors": 0,
+    "timeouts": 0,
+    "errorRate": 0,
+    "timeoutRate": 0,
+    "successRate": 100
+  },
+  "categories": {
+    "University Overview & Campuses": {
+      "total": 8,
+      "retrievalHits": 8,
+      "precisionSum": 3.6000000000000005,
+      "reciprocalRankSum": 6.5,
+      "answerPassCount": 0,
+      "durationSum": 1198
+    },
+    "Admissions & Procedures": {
+      "total": 8,
+      "retrievalHits": 7,
+      "precisionSum": 5,
+      "reciprocalRankSum": 6.333333333333333,
+      "answerPassCount": 0,
+      "durationSum": 803
+    },
+    "Academic Programs": {
+      "total": 10,
+      "retrievalHits": 10,
+      "precisionSum": 5,
+      "reciprocalRankSum": 9.5,
+      "answerPassCount": 0,
+      "durationSum": 1032
+    },
+    "Eligibility Criteria": {
+      "total": 10,
+      "retrievalHits": 9,
+      "precisionSum": 4,
+      "reciprocalRankSum": 7.833333333333333,
+      "answerPassCount": 0,
+      "durationSum": 1017
+    },
+    "Tuition Fees": {
+      "total": 10,
+      "retrievalHits": 10,
+      "precisionSum": 6.8,
+      "reciprocalRankSum": 10,
+      "answerPassCount": 0,
+      "durationSum": 1123
+    },
+    "Scholarships & Financial Aid": {
+      "total": 8,
+      "retrievalHits": 7,
+      "precisionSum": 5.3999999999999995,
+      "reciprocalRankSum": 6,
+      "answerPassCount": 0,
+      "durationSum": 787
+    },
+    "Faculties & Academics": {
+      "total": 8,
+      "retrievalHits": 7,
+      "precisionSum": 3,
+      "reciprocalRankSum": 6.5,
+      "answerPassCount": 0,
+      "durationSum": 731
+    },
+    "Facilities & Contacts": {
+      "total": 8,
+      "retrievalHits": 3,
+      "precisionSum": 0.6000000000000001,
+      "reciprocalRankSum": 2.5,
+      "answerPassCount": 0,
+      "durationSum": 751
+    },
+    "Program Comparison": {
+      "total": 10,
+      "retrievalHits": 10,
+      "precisionSum": 5.000000000000001,
+      "reciprocalRankSum": 7.5,
+      "answerPassCount": 0,
+      "durationSum": 983
+    },
+    "Program Finder": {
+      "total": 10,
+      "retrievalHits": 10,
+      "precisionSum": 6.8,
+      "reciprocalRankSum": 9,
+      "answerPassCount": 0,
+      "durationSum": 1154
+    },
+    "Negative & Partial Support": {
+      "total": 10,
+      "retrievalHits": 10,
+      "precisionSum": 0.8,
+      "reciprocalRankSum": 2.333333333333333,
+      "answerPassCount": 0,
+      "durationSum": 1031
+    },
+    "Linguistic Diversity": {
+      "total": 10,
+      "retrievalHits": 7,
+      "precisionSum": 3.1999999999999997,
+      "reciprocalRankSum": 4.366666666666667,
+      "answerPassCount": 0,
+      "durationSum": 954
+    }
+  },
+  "sessions": [],
+  "failedQueries": [
+    {
+      "id": "ELG-08",
+      "query": "ICS ke baad kya DPT kar sakte hain?",
+      "reason": "Expected source documents not retrieved in top 5",
+      "expectedStatus": "supported"
+    },
+    {
+      "id": "SCH-05",
+      "query": "Can students apply for HEC Need-Based Scholarships at Indus?",
+      "reason": "Expected source documents not retrieved in top 5",
+      "expectedStatus": "supported"
+    },
+    {
+      "id": "FAC-07",
+      "query": "What is the minimum passing CGPA for undergraduate graduation?",
+      "reason": "Expected source documents not retrieved in top 5",
+      "expectedStatus": "supported"
+    },
+    {
+      "id": "CON-03",
+      "query": "kya university mein transport facility available hai?",
+      "reason": "Expected source documents not retrieved in top 5",
+      "expectedStatus": "supported"
+    },
+    {
+      "id": "CON-04",
+      "query": "Does Indus University provide hostel accommodations for outstation students?",
+      "reason": "Expected source documents not retrieved in top 5",
+      "expectedStatus": "supported"
+    },
+    {
+      "id": "CON-05",
+      "query": "What are the admissions office operating hours?",
+      "reason": "Expected source documents not retrieved in top 5",
+      "expectedStatus": "supported"
+    },
+    {
+      "id": "CON-07",
+      "query": "Indus university postal code",
+      "reason": "Expected source documents not retrieved in top 5",
+      "expectedStatus": "supported"
+    },
+    {
+      "id": "CON-08",
+      "query": "Does Indus University have computer laboratories with high-speed internet?",
+      "reason": "Expected source documents not retrieved in top 5",
+      "expectedStatus": "supported"
+    },
+    {
+      "id": "LNG-02",
+      "query": "kya evening classes available hain masters programs k liye?",
+      "reason": "Expected source documents not retrieved in top 5",
+      "expectedStatus": "supported"
+    },
+    {
+      "id": "LNG-07",
+      "query": "is indus degree valid for foreign study or hec attested?",
+      "reason": "Expected source documents not retrieved in top 5",
+      "expectedStatus": "supported"
+    },
+    {
+      "id": "LNG-10",
+      "query": "kiya library me internet aur computer use kar sakte hain?",
+      "reason": "Expected source documents not retrieved in top 5",
+      "expectedStatus": "supported"
+    }
+  ],
+  "manualReviewQueries": [
+    {
+      "id": "CON-04",
+      "category": "Facilities & Contacts",
+      "query": "Does Indus University provide hostel accommodations for outstation students?",
+      "manualReviewReason": "Nuanced or conditional institutional criteria flagged for human verification."
+    }
+  ],
+  "queries": [
+    {
+      "id": "GOV-01",
+      "category": "University Overview & Campuses",
+      "style": "Natural English",
+      "query": "Where is Indus University located? What is the main campus address?",
+      "expectedStatus": "supported",
+      "retrievalMs": 521,
+      "generationMs": 0,
+      "durationMs": 521,
+      "retrieval": {
+        "queryId": "GOV-01",
+        "k": 5,
+        "chunkCount": 6,
+        "precisionAtK": 0.6,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 1.1333333333333333,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.7261,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "contact-php-chunk-0",
+            "url": "https://www.indus.edu.pk/contact.php",
+            "similarity": 0.5651,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "home-chunk-12",
+            "url": "https://www.indus.edu.pk/",
+            "similarity": 0.6032,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 5,
+            "id": "home-chunk-6",
+            "url": "https://www.indus.edu.pk/",
+            "similarity": 0.63,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "GOV-02",
+      "category": "University Overview & Campuses",
+      "style": "Natural English",
+      "query": "Does Indus University have an Education City campus?",
+      "expectedStatus": "supported",
+      "retrievalMs": 114,
+      "generationMs": 0,
+      "durationMs": 114,
+      "retrieval": {
+        "queryId": "GOV-02",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.2,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 0.5,
+        "averagePrecision": 0.5,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6999,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "educationcity-php-chunk-0",
+            "url": "https://www.indus.edu.pk/educationcity.php",
+            "similarity": 0.626,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "GOV-03",
+      "category": "University Overview & Campuses",
+      "style": "Roman Urdu",
+      "query": "Indus University ki location aur address kahan hai?",
+      "expectedStatus": "supported",
+      "retrievalMs": 109,
+      "generationMs": 0,
+      "durationMs": 109,
+      "retrieval": {
+        "queryId": "GOV-03",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.4,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 0.7,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6444,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "contact-php-chunk-0",
+            "url": "https://www.indus.edu.pk/contact.php",
+            "similarity": 0.6444,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 5,
+            "id": "home-chunk-3",
+            "url": "https://www.indus.edu.pk/",
+            "similarity": 0.5717,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "GOV-04",
+      "category": "University Overview & Campuses",
+      "style": "Natural English",
+      "query": "Who is the Chancellor of Indus University?",
+      "expectedStatus": "supported",
+      "retrievalMs": 95,
+      "generationMs": 0,
+      "durationMs": 95,
+      "retrieval": {
+        "queryId": "GOV-04",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.6,
+        "recallAtK": 1,
+        "reciprocalRank": 0.5,
+        "targetCoverage": 0.5,
+        "averagePrecision": 0.8833333333333333,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.7736,
+        "matchedChunks": [
+          {
+            "rank": 2,
+            "id": "chancellor-php-chunk-0",
+            "url": "https://www.indus.edu.pk/chancellor.php",
+            "similarity": 0.6801,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "vicechancellor-php-chunk-0",
+            "url": "https://www.indus.edu.pk/vicechancellor.php",
+            "similarity": 0.732,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 5,
+            "id": "vicechancellor-php-chunk-3",
+            "url": "https://www.indus.edu.pk/vicechancellor.php",
+            "similarity": 0.7692,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "GOV-05",
+      "category": "University Overview & Campuses",
+      "style": "Natural English",
+      "query": "Who is the Vice Chancellor of Indus University?",
+      "expectedStatus": "supported",
+      "retrievalMs": 92,
+      "generationMs": 0,
+      "durationMs": 92,
+      "retrieval": {
+        "queryId": "GOV-05",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.6,
+        "recallAtK": 1,
+        "reciprocalRank": 0.5,
+        "targetCoverage": 1,
+        "averagePrecision": 0.9583333333333333,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.7992,
+        "matchedChunks": [
+          {
+            "rank": 2,
+            "id": "vicechancellor-php-chunk-0",
+            "url": "https://www.indus.edu.pk/vicechancellor.php",
+            "similarity": 0.7984,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "vicechancellor-php-chunk-3",
+            "url": "https://www.indus.edu.pk/vicechancellor.php",
+            "similarity": 0.7992,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 4,
+            "id": "bog-php-chunk-0",
+            "url": "https://www.indus.edu.pk/bog.php",
+            "similarity": 0.5435,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "GOV-06",
+      "category": "University Overview & Campuses",
+      "style": "Natural English",
+      "query": "Is Indus University recognized by HEC and chartered by Government of Sindh?",
+      "expectedStatus": "supported",
+      "retrievalMs": 96,
+      "generationMs": 0,
+      "durationMs": 96,
+      "retrieval": {
+        "queryId": "GOV-06",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.2,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 0.5,
+        "averagePrecision": 0.5,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.7463,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "history-php-chunk-1",
+            "url": "https://www.indus.edu.pk/history.php",
+            "similarity": 0.7463,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "GOV-07",
+      "category": "University Overview & Campuses",
+      "style": "Roman Urdu",
+      "query": "indus university private hai ya government?",
+      "expectedStatus": "supported",
+      "retrievalMs": 97,
+      "generationMs": 0,
+      "durationMs": 97,
+      "retrieval": {
+        "queryId": "GOV-07",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.4,
+        "recallAtK": 1,
+        "reciprocalRank": 0.5,
+        "targetCoverage": 1,
+        "averagePrecision": 1.1666666666666665,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6548,
+        "matchedChunks": [
+          {
+            "rank": 2,
+            "id": "home-chunk-1",
+            "url": "https://www.indus.edu.pk/",
+            "similarity": 0.6052,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "home-chunk-0",
+            "url": "https://www.indus.edu.pk/",
+            "similarity": 0.6141,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "GOV-08",
+      "category": "University Overview & Campuses",
+      "style": "Short Query",
+      "query": "UAN helpline number",
+      "expectedStatus": "supported",
+      "retrievalMs": 74,
+      "generationMs": 0,
+      "durationMs": 74,
+      "retrieval": {
+        "queryId": "GOV-08",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.6,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 1.2083333333333333,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6301,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "contact-php-chunk-0",
+            "url": "https://www.indus.edu.pk/contact.php",
+            "similarity": 0.5772,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "home-chunk-6",
+            "url": "https://www.indus.edu.pk/",
+            "similarity": 0.5819,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 4,
+            "id": "home-chunk-3",
+            "url": "https://www.indus.edu.pk/",
+            "similarity": 0.542,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "ADM-01",
+      "category": "Admissions & Procedures",
+      "style": "Natural English",
+      "query": "How can I apply for admission at Indus University?",
+      "expectedStatus": "supported",
+      "retrievalMs": 106,
+      "generationMs": 0,
+      "durationMs": 106,
+      "retrieval": {
+        "queryId": "ADM-01",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.6,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 0.6666666666666666,
+        "averagePrecision": 1,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.8416,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "faq-php-chunk-0",
+            "url": "https://www.indus.edu.pk/faq.php",
+            "similarity": 0.8416,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "admission-php-chunk-0",
+            "url": "https://www.indus.edu.pk/admission.php",
+            "similarity": 0.7278,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "faq-php-chunk-1",
+            "url": "https://www.indus.edu.pk/faq.php",
+            "similarity": 0.7219,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "ADM-02",
+      "category": "Admissions & Procedures",
+      "style": "Roman Urdu",
+      "query": "admissions mein apply karne ka kya tareeqa hai?",
+      "expectedStatus": "supported",
+      "retrievalMs": 79,
+      "generationMs": 0,
+      "durationMs": 79,
+      "retrieval": {
+        "queryId": "ADM-02",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.8,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 0.3333333333333333,
+        "averagePrecision": 1.3333333333333333,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6732,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "criteria-php-chunk-11",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5648,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "criteria-php-chunk-4",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5317,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "criteria-php-chunk-8",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5128,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 4,
+            "id": "criteria-php-chunk-14",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5433,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "ADM-03",
+      "category": "Admissions & Procedures",
+      "style": "Natural English",
+      "query": "What documents are required for undergraduate admission?",
+      "expectedStatus": "supported",
+      "retrievalMs": 116,
+      "generationMs": 0,
+      "durationMs": 116,
+      "retrieval": {
+        "queryId": "ADM-03",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.8,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 1.9,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.7337,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "faq-php-chunk-1",
+            "url": "https://www.indus.edu.pk/faq.php",
+            "similarity": 0.5225,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "criteria-php-chunk-6",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.6018,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "criteria-php-chunk-5",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5771,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 5,
+            "id": "criteria-php-chunk-12",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5515,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "ADM-04",
+      "category": "Admissions & Procedures",
+      "style": "Short Query",
+      "query": "online admission portal link",
+      "expectedStatus": "supported",
+      "retrievalMs": 106,
+      "generationMs": 0,
+      "durationMs": 106,
+      "retrieval": {
+        "queryId": "ADM-04",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.8,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 1.9,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.8449,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "faq-php-chunk-0",
+            "url": "https://www.indus.edu.pk/faq.php",
+            "similarity": 0.8449,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "admission-php-chunk-0",
+            "url": "https://www.indus.edu.pk/admission.php",
+            "similarity": 0.683,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "faq-php-chunk-1",
+            "url": "https://www.indus.edu.pk/faq.php",
+            "similarity": 0.6917,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 5,
+            "id": "faq-php-chunk-2",
+            "url": "https://www.indus.edu.pk/faq.php",
+            "similarity": 0.7064,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "ADM-05",
+      "category": "Admissions & Procedures",
+      "style": "Natural English",
+      "query": "Does Indus University require an entry test for admission?",
+      "expectedStatus": "supported",
+      "retrievalMs": 103,
+      "generationMs": 0,
+      "durationMs": 103,
+      "retrieval": {
+        "queryId": "ADM-05",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.8,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 4,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.7131,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "criteria-php-chunk-11",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.6873,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "criteria-php-chunk-8",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.6133,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "criteria-php-chunk-4",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.6572,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 4,
+            "id": "criteria-php-chunk-9",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5335,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "ADM-06",
+      "category": "Admissions & Procedures",
+      "style": "Roman Urdu",
+      "query": "kya intermediate result ke baghair provisional admission mil sakta hai?",
+      "expectedStatus": "supported",
+      "retrievalMs": 99,
+      "generationMs": 0,
+      "durationMs": 99,
+      "retrieval": {
+        "queryId": "ADM-06",
+        "k": 5,
+        "chunkCount": 8,
+        "precisionAtK": 1,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 5,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.7037,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "criteria-php-chunk-5",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.6214,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "criteria-php-chunk-12",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5637,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "criteria-php-chunk-6",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.6028,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 4,
+            "id": "criteria-php-chunk-7",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.7023,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 5,
+            "id": "criteria-php-chunk-8",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.7037,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 6,
+            "id": "criteria-php-chunk-13",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5919,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 7,
+            "id": "criteria-php-chunk-0",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.638,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "ADM-07",
+      "category": "Admissions & Procedures",
+      "style": "Natural English",
+      "query": "What is the admission office contact email?",
+      "expectedStatus": "supported",
+      "retrievalMs": 94,
+      "generationMs": 0,
+      "durationMs": 94,
+      "retrieval": {
+        "queryId": "ADM-07",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.2,
+        "recallAtK": 1,
+        "reciprocalRank": 0.3333333333333333,
+        "targetCoverage": 0.5,
+        "averagePrecision": 0.16666666666666666,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.7053,
+        "matchedChunks": [
+          {
+            "rank": 3,
+            "id": "contact-php-chunk-0",
+            "url": "https://www.indus.edu.pk/contact.php",
+            "similarity": 0.62,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "ADM-08",
+      "category": "Admissions & Procedures",
+      "style": "Natural English",
+      "query": "What is the exact last date to apply for fall 2026 admission?",
+      "expectedStatus": "insufficient_evidence",
+      "retrievalMs": 100,
+      "generationMs": 0,
+      "durationMs": 100,
+      "retrieval": {
+        "queryId": "ADM-08",
+        "k": 5,
+        "chunkCount": 0,
+        "precisionAtK": 0,
+        "recallAtK": 0,
+        "reciprocalRank": 0,
+        "targetCoverage": 0,
+        "averagePrecision": 0,
+        "isSufficient": false,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.447,
+        "matchedChunks": []
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "PRG-01",
+      "category": "Academic Programs",
+      "style": "Natural English",
+      "query": "What undergraduate programs are offered at Indus University?",
+      "expectedStatus": "supported",
+      "retrievalMs": 109,
+      "generationMs": 0,
+      "durationMs": 109,
+      "retrieval": {
+        "queryId": "PRG-01",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.6,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 3,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.7337,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "course-php-chunk-0",
+            "url": "https://www.indus.edu.pk/course.php",
+            "similarity": 0.5396,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "course-php-chunk-1",
+            "url": "https://www.indus.edu.pk/course.php",
+            "similarity": 0.5689,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "course-php-chunk-3",
+            "url": "https://www.indus.edu.pk/course.php",
+            "similarity": 0.5645,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "PRG-02",
+      "category": "Academic Programs",
+      "style": "Natural English",
+      "query": "What master degree programs are available?",
+      "expectedStatus": "supported",
+      "retrievalMs": 106,
+      "generationMs": 0,
+      "durationMs": 106,
+      "retrieval": {
+        "queryId": "PRG-02",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.6,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 0.5,
+        "averagePrecision": 1.5,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.7337,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "course-php-chunk-3",
+            "url": "https://www.indus.edu.pk/course.php",
+            "similarity": 0.5645,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "course-php-chunk-0",
+            "url": "https://www.indus.edu.pk/course.php",
+            "similarity": 0.5396,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "course-php-chunk-1",
+            "url": "https://www.indus.edu.pk/course.php",
+            "similarity": 0.5689,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "PRG-03",
+      "category": "Academic Programs",
+      "style": "Natural English",
+      "query": "Does Indus University offer PhD programs?",
+      "expectedStatus": "supported",
+      "retrievalMs": 74,
+      "generationMs": 0,
+      "durationMs": 74,
+      "retrieval": {
+        "queryId": "PRG-03",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.2,
+        "recallAtK": 1,
+        "reciprocalRank": 0.5,
+        "targetCoverage": 0.5,
+        "averagePrecision": 0.25,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6997,
+        "matchedChunks": [
+          {
+            "rank": 2,
+            "id": "vicechancellor-php-chunk-1",
+            "url": "https://www.indus.edu.pk/vicechancellor.php",
+            "similarity": 0.662,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "PRG-04",
+      "category": "Academic Programs",
+      "style": "Roman Urdu",
+      "query": "indus mein kon kon se bachelor programs hain?",
+      "expectedStatus": "supported",
+      "retrievalMs": 99,
+      "generationMs": 0,
+      "durationMs": 99,
+      "retrieval": {
+        "queryId": "PRG-04",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.6,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 3,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.7337,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "course-php-chunk-0",
+            "url": "https://www.indus.edu.pk/course.php",
+            "similarity": 0.5396,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "course-php-chunk-1",
+            "url": "https://www.indus.edu.pk/course.php",
+            "similarity": 0.5689,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "course-php-chunk-3",
+            "url": "https://www.indus.edu.pk/course.php",
+            "similarity": 0.5645,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "PRG-05",
+      "category": "Academic Programs",
+      "style": "Natural English",
+      "query": "What programs are offered under Faculty of Computing and Information Technology?",
+      "expectedStatus": "supported",
+      "retrievalMs": 104,
+      "generationMs": 0,
+      "durationMs": 104,
+      "retrieval": {
+        "queryId": "PRG-05",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.6,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 1.5,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6513,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "fcit-php-chunk-7",
+            "url": "https://www.indus.edu.pk/fcit.php",
+            "similarity": 0.6513,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "course-php-chunk-1",
+            "url": "https://www.indus.edu.pk/course.php",
+            "similarity": 0.5106,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "fcit-php-chunk-0",
+            "url": "https://www.indus.edu.pk/fcit.php",
+            "similarity": 0.5219,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "PRG-06",
+      "category": "Academic Programs",
+      "style": "Natural English",
+      "query": "What degrees are offered in Faculty of Health and Medical Sciences?",
+      "expectedStatus": "supported",
+      "retrievalMs": 92,
+      "generationMs": 0,
+      "durationMs": 92,
+      "retrieval": {
+        "queryId": "PRG-06",
+        "k": 5,
+        "chunkCount": 1,
+        "precisionAtK": 0.2,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 0.5,
+        "averagePrecision": 1,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.5103,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "fhms-php-chunk-4",
+            "url": "https://www.indus.edu.pk/fhms.php",
+            "similarity": 0.5103,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "PRG-07",
+      "category": "Academic Programs",
+      "style": "Natural English",
+      "query": "What programs does the Faculty of Art and Design offer?",
+      "expectedStatus": "supported",
+      "retrievalMs": 110,
+      "generationMs": 0,
+      "durationMs": 110,
+      "retrieval": {
+        "queryId": "PRG-07",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 1,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 0.5,
+        "averagePrecision": 2.5,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6077,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "fcd-php-chunk-3",
+            "url": "https://www.indus.edu.pk/fcd.php",
+            "similarity": 0.6077,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "fcd-php-chunk-8",
+            "url": "https://www.indus.edu.pk/fcd.php",
+            "similarity": 0.4819,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "fcd-php-chunk-6",
+            "url": "https://www.indus.edu.pk/fcd.php",
+            "similarity": 0.5406,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 4,
+            "id": "fcd-php-chunk-9",
+            "url": "https://www.indus.edu.pk/fcd.php",
+            "similarity": 0.5199,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 5,
+            "id": "fcd-php-chunk-7",
+            "url": "https://www.indus.edu.pk/fcd.php",
+            "similarity": 0.5119,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "PRG-08",
+      "category": "Academic Programs",
+      "style": "Natural English",
+      "query": "What engineering programs are offered at Indus University?",
+      "expectedStatus": "supported",
+      "retrievalMs": 95,
+      "generationMs": 0,
+      "durationMs": 95,
+      "retrieval": {
+        "queryId": "PRG-08",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.2,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 0.3333333333333333,
+        "averagePrecision": 0.3333333333333333,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6959,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "course-php-chunk-1",
+            "url": "https://www.indus.edu.pk/course.php",
+            "similarity": 0.5075,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "PRG-09",
+      "category": "Academic Programs",
+      "style": "Roman Urdu",
+      "query": "business department mein kaunse programs hain?",
+      "expectedStatus": "supported",
+      "retrievalMs": 114,
+      "generationMs": 0,
+      "durationMs": 114,
+      "retrieval": {
+        "queryId": "PRG-09",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.6,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 1.5,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.5922,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "course-php-chunk-3",
+            "url": "https://www.indus.edu.pk/course.php",
+            "similarity": 0.4955,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "fms-php-chunk-6",
+            "url": "https://www.indus.edu.pk/fms.php",
+            "similarity": 0.5714,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "fms-php-chunk-5",
+            "url": "https://www.indus.edu.pk/fms.php",
+            "similarity": 0.5369,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "PRG-10",
+      "category": "Academic Programs",
+      "style": "Natural English",
+      "query": "Is Doctor of Physical Therapy a 5-year program at Indus?",
+      "expectedStatus": "supported",
+      "retrievalMs": 129,
+      "generationMs": 0,
+      "durationMs": 129,
+      "retrieval": {
+        "queryId": "PRG-10",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.4,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 0.8333333333333333,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.7778,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "course-php-chunk-2",
+            "url": "https://www.indus.edu.pk/course.php",
+            "similarity": 0.5369,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "fhms-php-chunk-7",
+            "url": "https://www.indus.edu.pk/fhms.php",
+            "similarity": 0.7778,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "ELG-01",
+      "category": "Eligibility Criteria",
+      "style": "Natural English",
+      "query": "What is the eligibility criteria for BS Computer Science?",
+      "expectedStatus": "supported",
+      "retrievalMs": 81,
+      "generationMs": 0,
+      "durationMs": 81,
+      "retrieval": {
+        "queryId": "ELG-01",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.4,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 1.6666666666666665,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6705,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "criteria-php-chunk-7",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.6341,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "criteria-php-chunk-8",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.6705,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "ELG-02",
+      "category": "Eligibility Criteria",
+      "style": "Natural English",
+      "query": "Can a Pre-Medical student apply for BS Software Engineering?",
+      "expectedStatus": "supported",
+      "retrievalMs": 118,
+      "generationMs": 0,
+      "durationMs": 118,
+      "retrieval": {
+        "queryId": "ELG-02",
+        "k": 5,
+        "chunkCount": 8,
+        "precisionAtK": 0.8,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 3.55,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.716,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "criteria-php-chunk-7",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.716,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "criteria-php-chunk-8",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.7047,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 4,
+            "id": "criteria-php-chunk-1",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.48,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 5,
+            "id": "criteria-php-chunk-11",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.6262,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 8,
+            "id": "criteria-php-chunk-10",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5497,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "ELG-03",
+      "category": "Eligibility Criteria",
+      "style": "Natural English",
+      "query": "What are the requirements for Doctor of Physical Therapy (DPT)?",
+      "expectedStatus": "supported",
+      "retrievalMs": 90,
+      "generationMs": 0,
+      "durationMs": 90,
+      "retrieval": {
+        "queryId": "ELG-03",
+        "k": 5,
+        "chunkCount": 4,
+        "precisionAtK": 0.4,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 1.5,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6286,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "criteria-php-chunk-11",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.48,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 4,
+            "id": "criteria-php-chunk-10",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.4939,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "ELG-04",
+      "category": "Eligibility Criteria",
+      "style": "Natural English",
+      "query": "What is the eligibility criteria for BE Electrical Engineering?",
+      "expectedStatus": "supported",
+      "retrievalMs": 98,
+      "generationMs": 0,
+      "durationMs": 98,
+      "retrieval": {
+        "queryId": "ELG-04",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.6,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 2.6,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.5505,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "criteria-php-chunk-9",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5505,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "criteria-php-chunk-10",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.4946,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 5,
+            "id": "criteria-php-chunk-8",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5049,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "ELG-05",
+      "category": "Eligibility Criteria",
+      "style": "Roman Urdu",
+      "query": "BBA ke liye inter mein kitne marks chahiye hote hain?",
+      "expectedStatus": "supported",
+      "retrievalMs": 110,
+      "generationMs": 0,
+      "durationMs": 110,
+      "retrieval": {
+        "queryId": "ELG-05",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.2,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 1,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.5475,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "criteria-php-chunk-12",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5475,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "ELG-06",
+      "category": "Eligibility Criteria",
+      "style": "Natural English",
+      "query": "What is the eligibility criteria for Bachelor of Textile Design (BTD)?",
+      "expectedStatus": "supported",
+      "retrievalMs": 106,
+      "generationMs": 0,
+      "durationMs": 106,
+      "retrieval": {
+        "queryId": "ELG-06",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.2,
+        "recallAtK": 1,
+        "reciprocalRank": 0.3333333333333333,
+        "targetCoverage": 1,
+        "averagePrecision": 0.3333333333333333,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.7441,
+        "matchedChunks": [
+          {
+            "rank": 3,
+            "id": "criteria-php-chunk-4",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.7441,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "ELG-07",
+      "category": "Eligibility Criteria",
+      "style": "Natural English",
+      "query": "Can DAE diploma holders apply for engineering programs?",
+      "expectedStatus": "supported",
+      "retrievalMs": 105,
+      "generationMs": 0,
+      "durationMs": 105,
+      "retrieval": {
+        "queryId": "ELG-07",
+        "k": 5,
+        "chunkCount": 8,
+        "precisionAtK": 0.8,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 3.216666666666667,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.7423,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "criteria-php-chunk-10",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.6091,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "criteria-php-chunk-9",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.608,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 4,
+            "id": "criteria-php-chunk-7",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.7423,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 5,
+            "id": "criteria-php-chunk-8",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.7218,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 8,
+            "id": "criteria-php-chunk-1",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.484,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "ELG-08",
+      "category": "Eligibility Criteria",
+      "style": "Roman Urdu",
+      "query": "ICS ke baad kya DPT kar sakte hain?",
+      "expectedStatus": "supported",
+      "retrievalMs": 102,
+      "generationMs": 0,
+      "durationMs": 102,
+      "retrieval": {
+        "queryId": "ELG-08",
+        "k": 5,
+        "chunkCount": 4,
+        "precisionAtK": 0,
+        "recallAtK": 0,
+        "reciprocalRank": 0,
+        "targetCoverage": 0,
+        "averagePrecision": 0,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": false,
+        "topSimilarity": 0.5376,
+        "matchedChunks": []
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "ELG-09",
+      "category": "Eligibility Criteria",
+      "style": "Natural English",
+      "query": "What are the admission criteria for MBA 1.5 years and MBA 2 years?",
+      "expectedStatus": "supported",
+      "retrievalMs": 117,
+      "generationMs": 0,
+      "durationMs": 117,
+      "retrieval": {
+        "queryId": "ELG-09",
+        "k": 5,
+        "chunkCount": 6,
+        "precisionAtK": 0.4,
+        "recallAtK": 1,
+        "reciprocalRank": 0.5,
+        "targetCoverage": 1,
+        "averagePrecision": 1.1666666666666665,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.7096,
+        "matchedChunks": [
+          {
+            "rank": 2,
+            "id": "criteria-php-chunk-14",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.6311,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "criteria-php-chunk-13",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5746,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "ELG-10",
+      "category": "Eligibility Criteria",
+      "style": "Natural English",
+      "query": "What is the minimum percentage required for BS Medical Technology?",
+      "expectedStatus": "supported",
+      "retrievalMs": 90,
+      "generationMs": 0,
+      "durationMs": 90,
+      "retrieval": {
+        "queryId": "ELG-10",
+        "k": 5,
+        "chunkCount": 2,
+        "precisionAtK": 0.2,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 1,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.5576,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "criteria-php-chunk-11",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5576,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "FEE-01",
+      "category": "Tuition Fees",
+      "style": "Natural English",
+      "query": "What is the tuition fee per credit hour for BS Computer Science?",
+      "expectedStatus": "supported",
+      "retrievalMs": 111,
+      "generationMs": 0,
+      "durationMs": 111,
+      "retrieval": {
+        "queryId": "FEE-01",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.6,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 3,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6945,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "fee-php-chunk-14",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.6945,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "fee-php-chunk-12",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.4954,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "fee-php-chunk-13",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.5725,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "FEE-02",
+      "category": "Tuition Fees",
+      "style": "Natural English",
+      "query": "What is the total tuition fee for BSCS for 140 credit hours?",
+      "expectedStatus": "supported",
+      "retrievalMs": 132,
+      "generationMs": 0,
+      "durationMs": 132,
+      "retrieval": {
+        "queryId": "FEE-02",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.6,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 2.1,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6737,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "fee-php-chunk-12",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.4846,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 4,
+            "id": "fee-php-chunk-14",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.6737,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 5,
+            "id": "fee-php-chunk-13",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.5412,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "FEE-03",
+      "category": "Tuition Fees",
+      "style": "Natural English",
+      "query": "What is the fee structure of Doctor of Physical Therapy (DPT)?",
+      "expectedStatus": "supported",
+      "retrievalMs": 113,
+      "generationMs": 0,
+      "durationMs": 113,
+      "retrieval": {
+        "queryId": "FEE-03",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.8,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 4,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6931,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "fee-php-chunk-12",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.5113,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "fee-php-chunk-0",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.6071,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "fee-php-chunk-10",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.6931,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 4,
+            "id": "fee-php-chunk-14",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.6926,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "FEE-04",
+      "category": "Tuition Fees",
+      "style": "Roman Urdu",
+      "query": "BS Software Engineering ki per credit hour fee kitni hai?",
+      "expectedStatus": "supported",
+      "retrievalMs": 114,
+      "generationMs": 0,
+      "durationMs": 114,
+      "retrieval": {
+        "queryId": "FEE-04",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.6,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 2.75,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.7388,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "fee-php-chunk-12",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.5443,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "fee-php-chunk-14",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.7388,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 4,
+            "id": "fee-php-chunk-13",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.6564,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "FEE-05",
+      "category": "Tuition Fees",
+      "style": "Natural English",
+      "query": "What is the tuition fee per credit hour for BBA?",
+      "expectedStatus": "supported",
+      "retrievalMs": 123,
+      "generationMs": 0,
+      "durationMs": 123,
+      "retrieval": {
+        "queryId": "FEE-05",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.8,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 4,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6974,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "fee-php-chunk-12",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.5298,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "fee-php-chunk-13",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.6974,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "fee-php-chunk-14",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.6721,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 4,
+            "id": "fee-php-chunk-0",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.6169,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "FEE-06",
+      "category": "Tuition Fees",
+      "style": "Natural English",
+      "query": "What is the semester registration fee at Indus University?",
+      "expectedStatus": "supported",
+      "retrievalMs": 103,
+      "generationMs": 0,
+      "durationMs": 103,
+      "retrieval": {
+        "queryId": "FEE-06",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.8,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 4,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.695,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "fee-php-chunk-14",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.695,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "fee-php-chunk-13",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.5309,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "fee-php-chunk-0",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.6339,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 4,
+            "id": "fee-php-chunk-5",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.5394,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "FEE-07",
+      "category": "Tuition Fees",
+      "style": "Natural English",
+      "query": "What is the graduation degree fee charged by Indus University?",
+      "expectedStatus": "supported",
+      "retrievalMs": 97,
+      "generationMs": 0,
+      "durationMs": 97,
+      "retrieval": {
+        "queryId": "FEE-07",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.8,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 4,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6953,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "fee-php-chunk-14",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.6953,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "fee-php-chunk-0",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.6472,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "fee-php-chunk-13",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.545,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 4,
+            "id": "fee-php-chunk-10",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.6328,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "FEE-08",
+      "category": "Tuition Fees",
+      "style": "Roman Urdu",
+      "query": "BTD textile design ki total tuition fees kitni hai?",
+      "expectedStatus": "supported",
+      "retrievalMs": 109,
+      "generationMs": 0,
+      "durationMs": 109,
+      "retrieval": {
+        "queryId": "FEE-08",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.4,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 1.6666666666666665,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.7365,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "fee-php-chunk-11",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.7365,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "fee-php-chunk-14",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.6839,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "FEE-09",
+      "category": "Tuition Fees",
+      "style": "Natural English",
+      "query": "How much is the admission processing fee?",
+      "expectedStatus": "supported",
+      "retrievalMs": 102,
+      "generationMs": 0,
+      "durationMs": 102,
+      "retrieval": {
+        "queryId": "FEE-09",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.8,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 4,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.8113,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "fee-php-chunk-14",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.7702,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "fee-php-chunk-0",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.766,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "fee-php-chunk-10",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.7149,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 4,
+            "id": "fee-php-chunk-5",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.6537,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "FEE-10",
+      "category": "Tuition Fees",
+      "style": "Natural English",
+      "query": "What is the fee per credit hour for MS Computer Science?",
+      "expectedStatus": "supported",
+      "retrievalMs": 119,
+      "generationMs": 0,
+      "durationMs": 119,
+      "retrieval": {
+        "queryId": "FEE-10",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.6,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 2.6,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6916,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "fee-php-chunk-13",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.5738,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "fee-php-chunk-14",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.6916,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 5,
+            "id": "fee-php-chunk-5",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.5124,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "SCH-01",
+      "category": "Scholarships & Financial Aid",
+      "style": "Natural English",
+      "query": "Does Indus University offer merit scholarships for new students?",
+      "expectedStatus": "supported",
+      "retrievalMs": 102,
+      "generationMs": 0,
+      "durationMs": 102,
+      "retrieval": {
+        "queryId": "SCH-01",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.8,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 4,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.829,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "fee-php-chunk-0",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.7694,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "fee-php-chunk-3",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.829,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "fee-php-chunk-7",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.8069,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 4,
+            "id": "fee-php-chunk-5",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.6927,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "SCH-02",
+      "category": "Scholarships & Financial Aid",
+      "style": "Roman Urdu",
+      "query": "Indus mein scholarship kaise milti hai?",
+      "expectedStatus": "supported",
+      "retrievalMs": 80,
+      "generationMs": 0,
+      "durationMs": 80,
+      "retrieval": {
+        "queryId": "SCH-02",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 1,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 2.5,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.7611,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "fee-php-chunk-0",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.6828,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "fee-php-chunk-3",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.7611,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "fee-php-chunk-7",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.7273,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 4,
+            "id": "fee-php-chunk-5",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.6418,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 5,
+            "id": "faq-php-chunk-2",
+            "url": "https://www.indus.edu.pk/faq.php",
+            "similarity": 0.5839,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "SCH-03",
+      "category": "Scholarships & Financial Aid",
+      "style": "Natural English",
+      "query": "Is there a sibling discount or kinship concession available?",
+      "expectedStatus": "supported",
+      "retrievalMs": 97,
+      "generationMs": 0,
+      "durationMs": 97,
+      "retrieval": {
+        "queryId": "SCH-03",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 1,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 5,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6814,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "fee-php-chunk-7",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.6814,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "fee-php-chunk-6",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.5665,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "fee-php-chunk-4",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.5212,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 4,
+            "id": "fee-php-chunk-0",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.575,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 5,
+            "id": "fee-php-chunk-5",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.5054,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "SCH-04",
+      "category": "Scholarships & Financial Aid",
+      "style": "Natural English",
+      "query": "What percentage discount is given for 80% plus marks in Intermediate?",
+      "expectedStatus": "supported",
+      "retrievalMs": 98,
+      "generationMs": 0,
+      "durationMs": 98,
+      "retrieval": {
+        "queryId": "SCH-04",
+        "k": 5,
+        "chunkCount": 8,
+        "precisionAtK": 0.8,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 3.55,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6658,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "fee-php-chunk-0",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.5895,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "fee-php-chunk-4",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.5606,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 4,
+            "id": "fee-php-chunk-7",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.4997,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 5,
+            "id": "fee-php-chunk-1",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.5276,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "SCH-05",
+      "category": "Scholarships & Financial Aid",
+      "style": "Natural English",
+      "query": "Can students apply for HEC Need-Based Scholarships at Indus?",
+      "expectedStatus": "supported",
+      "retrievalMs": 113,
+      "generationMs": 0,
+      "durationMs": 113,
+      "retrieval": {
+        "queryId": "SCH-05",
+        "k": 5,
+        "chunkCount": 0,
+        "precisionAtK": 0,
+        "recallAtK": 0,
+        "reciprocalRank": 0,
+        "targetCoverage": 0,
+        "averagePrecision": 0,
+        "isSufficient": false,
+        "sufficiencyCorrect": false,
+        "evidenceRetrieved": false,
+        "topSimilarity": 0.7529,
+        "matchedChunks": []
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "SCH-06",
+      "category": "Scholarships & Financial Aid",
+      "style": "Short Query",
+      "query": "sports quota scholarship",
+      "expectedStatus": "supported",
+      "retrievalMs": 101,
+      "generationMs": 0,
+      "durationMs": 101,
+      "retrieval": {
+        "queryId": "SCH-06",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 1,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 5,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.7448,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "fee-php-chunk-6",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.7448,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "fee-php-chunk-5",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.6387,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "fee-php-chunk-3",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.6685,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 4,
+            "id": "fee-php-chunk-7",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.6673,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 5,
+            "id": "fee-php-chunk-0",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.5885,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "SCH-07",
+      "category": "Scholarships & Financial Aid",
+      "style": "Natural English",
+      "query": "How do I maintain my scholarship in subsequent semesters?",
+      "expectedStatus": "supported",
+      "retrievalMs": 79,
+      "generationMs": 0,
+      "durationMs": 79,
+      "retrieval": {
+        "queryId": "SCH-07",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.8,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 4,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.7079,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "fee-php-chunk-4",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.614,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "fee-php-chunk-7",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.6889,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "fee-php-chunk-6",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.5974,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 4,
+            "id": "fee-php-chunk-1",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.6312,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "SCH-08",
+      "category": "Scholarships & Financial Aid",
+      "style": "Natural English",
+      "query": "How to apply for the Elon Musk Mars Colonization Grant at Indus?",
+      "expectedStatus": "insufficient_evidence",
+      "retrievalMs": 117,
+      "generationMs": 0,
+      "durationMs": 117,
+      "retrieval": {
+        "queryId": "SCH-08",
+        "k": 5,
+        "chunkCount": 0,
+        "precisionAtK": 0,
+        "recallAtK": 1,
+        "reciprocalRank": 0,
+        "targetCoverage": 1,
+        "averagePrecision": 1,
+        "isSufficient": false,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.7066,
+        "matchedChunks": []
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "FAC-01",
+      "category": "Faculties & Academics",
+      "style": "Natural English",
+      "query": "What faculties exist at Indus University?",
+      "expectedStatus": "supported",
+      "retrievalMs": 99,
+      "generationMs": 0,
+      "durationMs": 99,
+      "retrieval": {
+        "queryId": "FAC-01",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.4,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 0.6666666666666666,
+        "averagePrecision": 0.6666666666666666,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.751,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "history-php-chunk-2",
+            "url": "https://www.indus.edu.pk/history.php",
+            "similarity": 0.7493,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "vicechancellor-php-chunk-3",
+            "url": "https://www.indus.edu.pk/vicechancellor.php",
+            "similarity": 0.7356,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "FAC-02",
+      "category": "Faculties & Academics",
+      "style": "Natural English",
+      "query": "What is the grading system and GPA scale used at Indus?",
+      "expectedStatus": "supported",
+      "retrievalMs": 102,
+      "generationMs": 0,
+      "durationMs": 102,
+      "retrieval": {
+        "queryId": "FAC-02",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.4,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 1.6666666666666665,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.5971,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "examination-php-chunk-0",
+            "url": "https://www.indus.edu.pk/examination.php",
+            "similarity": 0.5971,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "examination-php-chunk-8",
+            "url": "https://www.indus.edu.pk/examination.php",
+            "similarity": 0.5437,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "FAC-03",
+      "category": "Faculties & Academics",
+      "style": "Roman Urdu",
+      "query": "computing department ke Dean ya Chairperson kon hain?",
+      "expectedStatus": "supported",
+      "retrievalMs": 81,
+      "generationMs": 0,
+      "durationMs": 81,
+      "retrieval": {
+        "queryId": "FAC-03",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.4,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 0.3333333333333333,
+        "averagePrecision": 0.6666666666666666,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.5304,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "academiccouncil-php-chunk-1",
+            "url": "https://www.indus.edu.pk/academiccouncil.php",
+            "similarity": 0.5015,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "academiccouncil-php-chunk-0",
+            "url": "https://www.indus.edu.pk/academiccouncil.php",
+            "similarity": 0.5304,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "FAC-04",
+      "category": "Faculties & Academics",
+      "style": "Natural English",
+      "query": "Are Indus engineering degrees accredited by PEC?",
+      "expectedStatus": "supported",
+      "retrievalMs": 78,
+      "generationMs": 0,
+      "durationMs": 78,
+      "retrieval": {
+        "queryId": "FAC-04",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.2,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 0.3333333333333333,
+        "averagePrecision": 0.3333333333333333,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.5974,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "qec-accreditation-php-chunk-3",
+            "url": "https://www.indus.edu.pk/qec/accreditation.php",
+            "similarity": 0.5114,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "FAC-05",
+      "category": "Faculties & Academics",
+      "style": "Natural English",
+      "query": "Does Faculty of Health and Medical Sciences have clinical training affiliations?",
+      "expectedStatus": "supported",
+      "retrievalMs": 99,
+      "generationMs": 0,
+      "durationMs": 99,
+      "retrieval": {
+        "queryId": "FAC-05",
+        "k": 5,
+        "chunkCount": 1,
+        "precisionAtK": 0.2,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 1,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.4812,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "fhms-php-chunk-1",
+            "url": "https://www.indus.edu.pk/fhms.php",
+            "similarity": 0.4812,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "FAC-06",
+      "category": "Faculties & Academics",
+      "style": "Natural English",
+      "query": "What facilities and studios are available in Faculty of Art and Design?",
+      "expectedStatus": "supported",
+      "retrievalMs": 97,
+      "generationMs": 0,
+      "durationMs": 97,
+      "retrieval": {
+        "queryId": "FAC-06",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 1,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 5,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.5692,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "fcd-php-chunk-5",
+            "url": "https://www.indus.edu.pk/fcd.php",
+            "similarity": 0.5635,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "fcd-php-chunk-3",
+            "url": "https://www.indus.edu.pk/fcd.php",
+            "similarity": 0.5692,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "fcd-php-chunk-2",
+            "url": "https://www.indus.edu.pk/fcd.php",
+            "similarity": 0.515,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 4,
+            "id": "fcd-php-chunk-6",
+            "url": "https://www.indus.edu.pk/fcd.php",
+            "similarity": 0.4902,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 5,
+            "id": "fcd-php-chunk-4",
+            "url": "https://www.indus.edu.pk/fcd.php",
+            "similarity": 0.5146,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "FAC-07",
+      "category": "Faculties & Academics",
+      "style": "Natural English",
+      "query": "What is the minimum passing CGPA for undergraduate graduation?",
+      "expectedStatus": "supported",
+      "retrievalMs": 75,
+      "generationMs": 0,
+      "durationMs": 75,
+      "retrieval": {
+        "queryId": "FAC-07",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0,
+        "recallAtK": 0,
+        "reciprocalRank": 0,
+        "targetCoverage": 0,
+        "averagePrecision": 0,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": false,
+        "topSimilarity": 0.7337,
+        "matchedChunks": []
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "FAC-08",
+      "category": "Faculties & Academics",
+      "style": "Roman Urdu",
+      "query": "kya Indus mein semester system follow hota hai?",
+      "expectedStatus": "supported",
+      "retrievalMs": 100,
+      "generationMs": 0,
+      "durationMs": 100,
+      "retrieval": {
+        "queryId": "FAC-08",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.4,
+        "recallAtK": 1,
+        "reciprocalRank": 0.5,
+        "targetCoverage": 1,
+        "averagePrecision": 1.1666666666666665,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.5614,
+        "matchedChunks": [
+          {
+            "rank": 2,
+            "id": "course-php-chunk-1",
+            "url": "https://www.indus.edu.pk/course.php",
+            "similarity": 0.48,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "course-php-chunk-2",
+            "url": "https://www.indus.edu.pk/course.php",
+            "similarity": 0.48,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "CON-01",
+      "category": "Facilities & Contacts",
+      "style": "Natural English",
+      "query": "What is the official contact phone number for Indus University?",
+      "expectedStatus": "supported",
+      "retrievalMs": 104,
+      "generationMs": 0,
+      "durationMs": 104,
+      "retrieval": {
+        "queryId": "CON-01",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.2,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 1,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6648,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "contact-php-chunk-0",
+            "url": "https://www.indus.edu.pk/contact.php",
+            "similarity": 0.6339,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "CON-02",
+      "category": "Facilities & Contacts",
+      "style": "Natural English",
+      "query": "What is the library facility like at Indus University?",
+      "expectedStatus": "supported",
+      "retrievalMs": 88,
+      "generationMs": 0,
+      "durationMs": 88,
+      "retrieval": {
+        "queryId": "CON-02",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.2,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 0.3333333333333333,
+        "averagePrecision": 0.3333333333333333,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6392,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "home-chunk-2",
+            "url": "https://www.indus.edu.pk/",
+            "similarity": 0.6392,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "CON-03",
+      "category": "Facilities & Contacts",
+      "style": "Roman Urdu",
+      "query": "kya university mein transport facility available hai?",
+      "expectedStatus": "supported",
+      "retrievalMs": 90,
+      "generationMs": 0,
+      "durationMs": 90,
+      "retrieval": {
+        "queryId": "CON-03",
+        "k": 5,
+        "chunkCount": 0,
+        "precisionAtK": 0,
+        "recallAtK": 0,
+        "reciprocalRank": 0,
+        "targetCoverage": 0,
+        "averagePrecision": 0,
+        "isSufficient": false,
+        "sufficiencyCorrect": false,
+        "evidenceRetrieved": false,
+        "topSimilarity": 0.5274,
+        "matchedChunks": []
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "CON-04",
+      "category": "Facilities & Contacts",
+      "style": "Natural English",
+      "query": "Does Indus University provide hostel accommodations for outstation students?",
+      "expectedStatus": "supported",
+      "retrievalMs": 105,
+      "generationMs": 0,
+      "durationMs": 105,
+      "retrieval": {
+        "queryId": "CON-04",
+        "k": 5,
+        "chunkCount": 0,
+        "precisionAtK": 0,
+        "recallAtK": 0,
+        "reciprocalRank": 0,
+        "targetCoverage": 0,
+        "averagePrecision": 0,
+        "isSufficient": false,
+        "sufficiencyCorrect": false,
+        "evidenceRetrieved": false,
+        "topSimilarity": 0.5969,
+        "matchedChunks": []
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "CON-05",
+      "category": "Facilities & Contacts",
+      "style": "Natural English",
+      "query": "What are the admissions office operating hours?",
+      "expectedStatus": "supported",
+      "retrievalMs": 99,
+      "generationMs": 0,
+      "durationMs": 99,
+      "retrieval": {
+        "queryId": "CON-05",
+        "k": 5,
+        "chunkCount": 0,
+        "precisionAtK": 0,
+        "recallAtK": 0,
+        "reciprocalRank": 0,
+        "targetCoverage": 0,
+        "averagePrecision": 0,
+        "isSufficient": false,
+        "sufficiencyCorrect": false,
+        "evidenceRetrieved": false,
+        "topSimilarity": 0.445,
+        "matchedChunks": []
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "CON-06",
+      "category": "Facilities & Contacts",
+      "style": "Roman Urdu",
+      "query": "admissions helpline ka email aur number batao",
+      "expectedStatus": "supported",
+      "retrievalMs": 97,
+      "generationMs": 0,
+      "durationMs": 97,
+      "retrieval": {
+        "queryId": "CON-06",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.2,
+        "recallAtK": 1,
+        "reciprocalRank": 0.5,
+        "targetCoverage": 1,
+        "averagePrecision": 0.5,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6689,
+        "matchedChunks": [
+          {
+            "rank": 2,
+            "id": "contact-php-chunk-0",
+            "url": "https://www.indus.edu.pk/contact.php",
+            "similarity": 0.5206,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "CON-07",
+      "category": "Facilities & Contacts",
+      "style": "Short Query",
+      "query": "Indus university postal code",
+      "expectedStatus": "supported",
+      "retrievalMs": 59,
+      "generationMs": 0,
+      "durationMs": 59,
+      "retrieval": {
+        "queryId": "CON-07",
+        "k": 5,
+        "chunkCount": 0,
+        "precisionAtK": 0,
+        "recallAtK": 0,
+        "reciprocalRank": 0,
+        "targetCoverage": 0,
+        "averagePrecision": 0,
+        "isSufficient": false,
+        "sufficiencyCorrect": false,
+        "evidenceRetrieved": false,
+        "topSimilarity": 0.5843,
+        "matchedChunks": []
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "CON-08",
+      "category": "Facilities & Contacts",
+      "style": "Natural English",
+      "query": "Does Indus University have computer laboratories with high-speed internet?",
+      "expectedStatus": "supported",
+      "retrievalMs": 109,
+      "generationMs": 0,
+      "durationMs": 109,
+      "retrieval": {
+        "queryId": "CON-08",
+        "k": 5,
+        "chunkCount": 0,
+        "precisionAtK": 0,
+        "recallAtK": 0,
+        "reciprocalRank": 0,
+        "targetCoverage": 0,
+        "averagePrecision": 0,
+        "isSufficient": false,
+        "sufficiencyCorrect": false,
+        "evidenceRetrieved": false,
+        "topSimilarity": 0.6421,
+        "matchedChunks": []
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "CMP-01",
+      "category": "Program Comparison",
+      "style": "Natural English",
+      "query": "BSCS vs BSSE",
+      "expectedStatus": "supported",
+      "retrievalMs": 114,
+      "generationMs": 0,
+      "durationMs": 114,
+      "retrieval": {
+        "queryId": "CMP-01",
+        "k": 5,
+        "chunkCount": 7,
+        "precisionAtK": 0.4,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 0.8333333333333333,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6594,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "fcit-php-chunk-7",
+            "url": "https://www.indus.edu.pk/fcit.php",
+            "similarity": 0.6594,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "fee-php-chunk-12",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.4817,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 7,
+            "id": "fee-php-chunk-14",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.48,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "CMP-02",
+      "category": "Program Comparison",
+      "style": "Roman Urdu",
+      "query": "BTD vs BID mein kya farq hai?",
+      "expectedStatus": "supported",
+      "retrievalMs": 114,
+      "generationMs": 0,
+      "durationMs": 114,
+      "retrieval": {
+        "queryId": "CMP-02",
+        "k": 5,
+        "chunkCount": 8,
+        "precisionAtK": 0.2,
+        "recallAtK": 1,
+        "reciprocalRank": 0.5,
+        "targetCoverage": 0.5,
+        "averagePrecision": 0.25,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.7163,
+        "matchedChunks": [
+          {
+            "rank": 2,
+            "id": "fee-php-chunk-11",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.6637,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 7,
+            "id": "fcd-php-chunk-7",
+            "url": "https://www.indus.edu.pk/fcd.php",
+            "similarity": 0.5478,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 8,
+            "id": "fcd-php-chunk-6",
+            "url": "https://www.indus.edu.pk/fcd.php",
+            "similarity": 0.4966,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "CMP-03",
+      "category": "Program Comparison",
+      "style": "Roman Urdu",
+      "query": "DPT vs BS Medical Technology compare karo",
+      "expectedStatus": "supported",
+      "retrievalMs": 92,
+      "generationMs": 0,
+      "durationMs": 92,
+      "retrieval": {
+        "queryId": "CMP-03",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.8,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 1.9,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.5244,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "fhms-php-chunk-6",
+            "url": "https://www.indus.edu.pk/fhms.php",
+            "similarity": 0.4855,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "fee-php-chunk-12",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.48,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "fhms-php-chunk-7",
+            "url": "https://www.indus.edu.pk/fhms.php",
+            "similarity": 0.5244,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 5,
+            "id": "fee-php-chunk-14",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.48,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "CMP-04",
+      "category": "Program Comparison",
+      "style": "Natural English",
+      "query": "Compare BSCS and BSSE admission criteria",
+      "expectedStatus": "supported",
+      "retrievalMs": 81,
+      "generationMs": 0,
+      "durationMs": 81,
+      "retrieval": {
+        "queryId": "CMP-04",
+        "k": 5,
+        "chunkCount": 8,
+        "precisionAtK": 0.4,
+        "recallAtK": 1,
+        "reciprocalRank": 0.5,
+        "targetCoverage": 1,
+        "averagePrecision": 1.1666666666666665,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6491,
+        "matchedChunks": [
+          {
+            "rank": 2,
+            "id": "criteria-php-chunk-8",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.6293,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "criteria-php-chunk-7",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.6328,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 7,
+            "id": "criteria-php-chunk-9",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5302,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 8,
+            "id": "criteria-php-chunk-11",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.565,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "CMP-05",
+      "category": "Program Comparison",
+      "style": "Roman Urdu",
+      "query": "BSCS aur BSSE ki fees compare karo",
+      "expectedStatus": "supported",
+      "retrievalMs": 115,
+      "generationMs": 0,
+      "durationMs": 115,
+      "retrieval": {
+        "queryId": "CMP-05",
+        "k": 5,
+        "chunkCount": 6,
+        "precisionAtK": 0.6,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 2.1,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.5697,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "fee-php-chunk-12",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.5168,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 4,
+            "id": "fee-php-chunk-13",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.5303,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 5,
+            "id": "fee-php-chunk-14",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.5697,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 6,
+            "id": "fee-php-chunk-10",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.482,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "CMP-06",
+      "category": "Program Comparison",
+      "style": "Natural English",
+      "query": "Compare BBA and BS Accounting & Finance",
+      "expectedStatus": "supported",
+      "retrievalMs": 86,
+      "generationMs": 0,
+      "durationMs": 86,
+      "retrieval": {
+        "queryId": "CMP-06",
+        "k": 5,
+        "chunkCount": 8,
+        "precisionAtK": 0.6,
+        "recallAtK": 1,
+        "reciprocalRank": 0.5,
+        "targetCoverage": 1,
+        "averagePrecision": 0.8,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6303,
+        "matchedChunks": [
+          {
+            "rank": 2,
+            "id": "fms-php-chunk-6",
+            "url": "https://www.indus.edu.pk/fms.php",
+            "similarity": 0.5525,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 4,
+            "id": "fee-php-chunk-12",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.5133,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 5,
+            "id": "fms-php-chunk-5",
+            "url": "https://www.indus.edu.pk/fms.php",
+            "similarity": 0.5216,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 7,
+            "id": "fee-php-chunk-13",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.5613,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "CMP-07",
+      "category": "Program Comparison",
+      "style": "Natural English",
+      "query": "BE Electrical Engineering vs BS Computer Science",
+      "expectedStatus": "supported",
+      "retrievalMs": 94,
+      "generationMs": 0,
+      "durationMs": 94,
+      "retrieval": {
+        "queryId": "CMP-07",
+        "k": 5,
+        "chunkCount": 8,
+        "precisionAtK": 0.6,
+        "recallAtK": 1,
+        "reciprocalRank": 0.5,
+        "targetCoverage": 1,
+        "averagePrecision": 0.5888888888888889,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.5802,
+        "matchedChunks": [
+          {
+            "rank": 2,
+            "id": "fee-php-chunk-12",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.4892,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "fcit-php-chunk-7",
+            "url": "https://www.indus.edu.pk/fcit.php",
+            "similarity": 0.5802,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 5,
+            "id": "dee-php-chunk-0",
+            "url": "https://www.indus.edu.pk/dee.php",
+            "similarity": 0.4943,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 6,
+            "id": "dee-php-chunk-1",
+            "url": "https://www.indus.edu.pk/dee.php",
+            "similarity": 0.5049,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "CMP-08",
+      "category": "Program Comparison",
+      "style": "Roman Urdu",
+      "query": "BTD aur BFD mein kya farq hai?",
+      "expectedStatus": "supported",
+      "retrievalMs": 88,
+      "generationMs": 0,
+      "durationMs": 88,
+      "retrieval": {
+        "queryId": "CMP-08",
+        "k": 5,
+        "chunkCount": 8,
+        "precisionAtK": 0.4,
+        "recallAtK": 1,
+        "reciprocalRank": 0.5,
+        "targetCoverage": 1,
+        "averagePrecision": 0.5,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6932,
+        "matchedChunks": [
+          {
+            "rank": 2,
+            "id": "fee-php-chunk-11",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.6932,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 4,
+            "id": "fcd-php-chunk-7",
+            "url": "https://www.indus.edu.pk/fcd.php",
+            "similarity": 0.628,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 8,
+            "id": "fcd-php-chunk-6",
+            "url": "https://www.indus.edu.pk/fcd.php",
+            "similarity": 0.5845,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "CMP-09",
+      "category": "Program Comparison",
+      "style": "Natural English",
+      "query": "Compare MSCS and MBA fees and credit hours",
+      "expectedStatus": "supported",
+      "retrievalMs": 99,
+      "generationMs": 0,
+      "durationMs": 99,
+      "retrieval": {
+        "queryId": "CMP-09",
+        "k": 5,
+        "chunkCount": 8,
+        "precisionAtK": 0.4,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 2,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6101,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "fee-php-chunk-13",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.6101,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "fee-php-chunk-12",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.5051,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "CMP-10",
+      "category": "Program Comparison",
+      "style": "Natural English",
+      "query": "BSCS vs MBBS",
+      "expectedStatus": "partially_supported",
+      "retrievalMs": 100,
+      "generationMs": 0,
+      "durationMs": 100,
+      "retrieval": {
+        "queryId": "CMP-10",
+        "k": 5,
+        "chunkCount": 4,
+        "precisionAtK": 0.6,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 1.375,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.5538,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "fcit-php-chunk-7",
+            "url": "https://www.indus.edu.pk/fcit.php",
+            "similarity": 0.5538,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "fee-php-chunk-12",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.48,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 4,
+            "id": "fee-php-chunk-14",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.48,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "FND-01",
+      "category": "Program Finder",
+      "style": "Natural English",
+      "query": "My Intermediate percentage is 52% and I studied Pre-Engineering. Suggest suitable programs.",
+      "expectedStatus": "supported",
+      "retrievalMs": 105,
+      "generationMs": 0,
+      "durationMs": 105,
+      "retrieval": {
+        "queryId": "FND-01",
+        "k": 5,
+        "chunkCount": 8,
+        "precisionAtK": 0.8,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 4,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.67,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "criteria-php-chunk-7",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.6652,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "criteria-php-chunk-8",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.67,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "criteria-php-chunk-10",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.537,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 4,
+            "id": "criteria-php-chunk-5",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.536,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 6,
+            "id": "criteria-php-chunk-9",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5624,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 7,
+            "id": "criteria-php-chunk-1",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.48,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 8,
+            "id": "criteria-php-chunk-12",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.48,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "FND-02",
+      "category": "Program Finder",
+      "style": "Natural English",
+      "query": "I got 550/1100 marks in FSC Pre-Medical with additional maths. What can I do?",
+      "expectedStatus": "supported",
+      "retrievalMs": 105,
+      "generationMs": 0,
+      "durationMs": 105,
+      "retrieval": {
+        "queryId": "FND-02",
+        "k": 5,
+        "chunkCount": 8,
+        "precisionAtK": 1,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 5,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6904,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "criteria-php-chunk-7",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.6904,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "criteria-php-chunk-1",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.4829,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "criteria-php-chunk-8",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.686,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 4,
+            "id": "criteria-php-chunk-11",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5925,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 5,
+            "id": "criteria-php-chunk-5",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.545,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 6,
+            "id": "criteria-php-chunk-6",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5158,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 7,
+            "id": "criteria-php-chunk-13",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5081,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 8,
+            "id": "criteria-php-chunk-12",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5048,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "FND-03",
+      "category": "Program Finder",
+      "style": "Natural English",
+      "query": "I did ICS with 65% marks. Can I apply for computing programs?",
+      "expectedStatus": "supported",
+      "retrievalMs": 140,
+      "generationMs": 0,
+      "durationMs": 140,
+      "retrieval": {
+        "queryId": "FND-03",
+        "k": 5,
+        "chunkCount": 8,
+        "precisionAtK": 0.6,
+        "recallAtK": 1,
+        "reciprocalRank": 0.5,
+        "targetCoverage": 1,
+        "averagePrecision": 1.7666666666666666,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.7074,
+        "matchedChunks": [
+          {
+            "rank": 2,
+            "id": "criteria-php-chunk-7",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.701,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "criteria-php-chunk-8",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.7074,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 5,
+            "id": "criteria-php-chunk-9",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5614,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 7,
+            "id": "criteria-php-chunk-5",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5539,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 8,
+            "id": "criteria-php-chunk-10",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5579,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "FND-04",
+      "category": "Program Finder",
+      "style": "Roman Urdu",
+      "query": "maine pre-medical kiya hai 62% marks ke sath, main kisme apply kar sakta hoon?",
+      "expectedStatus": "supported",
+      "retrievalMs": 132,
+      "generationMs": 0,
+      "durationMs": 132,
+      "retrieval": {
+        "queryId": "FND-04",
+        "k": 5,
+        "chunkCount": 8,
+        "precisionAtK": 1,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 5,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6867,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "criteria-php-chunk-7",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.6819,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "criteria-php-chunk-1",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.48,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "criteria-php-chunk-8",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.6867,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 4,
+            "id": "criteria-php-chunk-11",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5983,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 5,
+            "id": "criteria-php-chunk-0",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5391,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 6,
+            "id": "criteria-php-chunk-5",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5381,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 7,
+            "id": "criteria-php-chunk-6",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5028,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 8,
+            "id": "criteria-php-chunk-13",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.502,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "FND-05",
+      "category": "Program Finder",
+      "style": "Natural English",
+      "query": "I have 48% in I.Com. What degree programs can I join?",
+      "expectedStatus": "supported",
+      "retrievalMs": 111,
+      "generationMs": 0,
+      "durationMs": 111,
+      "retrieval": {
+        "queryId": "FND-05",
+        "k": 5,
+        "chunkCount": 8,
+        "precisionAtK": 0.8,
+        "recallAtK": 1,
+        "reciprocalRank": 0.5,
+        "targetCoverage": 1,
+        "averagePrecision": 2.716666666666667,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6864,
+        "matchedChunks": [
+          {
+            "rank": 2,
+            "id": "criteria-php-chunk-10",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5512,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "criteria-php-chunk-5",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5883,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 4,
+            "id": "criteria-php-chunk-9",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.557,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 5,
+            "id": "criteria-php-chunk-12",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5272,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "FND-06",
+      "category": "Program Finder",
+      "style": "Roman Urdu",
+      "query": "mujhe designing mein interest hai, Indus mein konsa program choose karun?",
+      "expectedStatus": "supported",
+      "retrievalMs": 116,
+      "generationMs": 0,
+      "durationMs": 116,
+      "retrieval": {
+        "queryId": "FND-06",
+        "k": 5,
+        "chunkCount": 8,
+        "precisionAtK": 0.2,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 0.5,
+        "averagePrecision": 0.5,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6511,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "course-php-chunk-1",
+            "url": "https://www.indus.edu.pk/course.php",
+            "similarity": 0.48,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 6,
+            "id": "fcd-php-chunk-7",
+            "url": "https://www.indus.edu.pk/fcd.php",
+            "similarity": 0.5111,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 8,
+            "id": "fcd-php-chunk-9",
+            "url": "https://www.indus.edu.pk/fcd.php",
+            "similarity": 0.4806,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "FND-07",
+      "category": "Program Finder",
+      "style": "Natural English",
+      "query": "I have 58% in Pre-Engineering. Can I apply for BE Electrical Engineering?",
+      "expectedStatus": "supported",
+      "retrievalMs": 122,
+      "generationMs": 0,
+      "durationMs": 122,
+      "retrieval": {
+        "queryId": "FND-07",
+        "k": 5,
+        "chunkCount": 8,
+        "precisionAtK": 0.6,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 2.1,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6705,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "criteria-php-chunk-10",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5553,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 4,
+            "id": "criteria-php-chunk-7",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.6557,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 5,
+            "id": "criteria-php-chunk-9",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5724,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 6,
+            "id": "criteria-php-chunk-8",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.6705,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 7,
+            "id": "criteria-php-chunk-11",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5763,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 8,
+            "id": "criteria-php-chunk-5",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5666,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "FND-08",
+      "category": "Program Finder",
+      "style": "Natural English",
+      "query": "DAE in Electrical with 68%. What programs can I apply for?",
+      "expectedStatus": "supported",
+      "retrievalMs": 98,
+      "generationMs": 0,
+      "durationMs": 98,
+      "retrieval": {
+        "queryId": "FND-08",
+        "k": 5,
+        "chunkCount": 8,
+        "precisionAtK": 0.6,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 2.6,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.7332,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "criteria-php-chunk-10",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5869,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "criteria-php-chunk-9",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5869,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 5,
+            "id": "criteria-php-chunk-5",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5341,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 6,
+            "id": "criteria-php-chunk-7",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.7332,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 8,
+            "id": "criteria-php-chunk-11",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5962,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "FND-09",
+      "category": "Program Finder",
+      "style": "Roman Urdu",
+      "query": "42% marks hain inter arts mein, kya koi program milega?",
+      "expectedStatus": "supported",
+      "retrievalMs": 107,
+      "generationMs": 0,
+      "durationMs": 107,
+      "retrieval": {
+        "queryId": "FND-09",
+        "k": 5,
+        "chunkCount": 8,
+        "precisionAtK": 0.8,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 3.55,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.7097,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "criteria-php-chunk-5",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.6251,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "criteria-php-chunk-12",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5381,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 4,
+            "id": "criteria-php-chunk-6",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5961,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 5,
+            "id": "criteria-php-chunk-7",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.6983,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 6,
+            "id": "criteria-php-chunk-13",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5421,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 7,
+            "id": "criteria-php-chunk-8",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.7097,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 8,
+            "id": "criteria-php-chunk-9",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.6048,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "FND-10",
+      "category": "Program Finder",
+      "style": "Natural English",
+      "query": "I studied Pre-Medical with 54% marks. Am I eligible for DPT?",
+      "expectedStatus": "supported",
+      "retrievalMs": 118,
+      "generationMs": 0,
+      "durationMs": 118,
+      "retrieval": {
+        "queryId": "FND-10",
+        "k": 5,
+        "chunkCount": 8,
+        "precisionAtK": 0.4,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 1.5,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6494,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "criteria-php-chunk-10",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.6243,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 4,
+            "id": "criteria-php-chunk-7",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.6494,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 6,
+            "id": "criteria-php-chunk-8",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.6471,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 7,
+            "id": "criteria-php-chunk-11",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5654,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 8,
+            "id": "criteria-php-chunk-1",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.48,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "NEG-01",
+      "category": "Negative & Partial Support",
+      "style": "Natural English",
+      "query": "Does Indus University offer a PhD in Quantum Computing?",
+      "expectedStatus": "insufficient_evidence",
+      "retrievalMs": 92,
+      "generationMs": 0,
+      "durationMs": 92,
+      "retrieval": {
+        "queryId": "NEG-01",
+        "k": 5,
+        "chunkCount": 0,
+        "precisionAtK": 0,
+        "recallAtK": 1,
+        "reciprocalRank": 0,
+        "targetCoverage": 1,
+        "averagePrecision": 1,
+        "isSufficient": false,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6065,
+        "matchedChunks": []
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "NEG-02",
+      "category": "Negative & Partial Support",
+      "style": "Natural English",
+      "query": "Does Indus University offer an MBBS degree?",
+      "expectedStatus": "insufficient_evidence",
+      "retrievalMs": 146,
+      "generationMs": 0,
+      "durationMs": 146,
+      "retrieval": {
+        "queryId": "NEG-02",
+        "k": 5,
+        "chunkCount": 0,
+        "precisionAtK": 0,
+        "recallAtK": 1,
+        "reciprocalRank": 0,
+        "targetCoverage": 1,
+        "averagePrecision": 1,
+        "isSufficient": false,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.7247,
+        "matchedChunks": []
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "NEG-03",
+      "category": "Negative & Partial Support",
+      "style": "Natural English",
+      "query": "What are the fees and admission criteria for the London branch campus?",
+      "expectedStatus": "insufficient_evidence",
+      "retrievalMs": 131,
+      "generationMs": 0,
+      "durationMs": 131,
+      "retrieval": {
+        "queryId": "NEG-03",
+        "k": 5,
+        "chunkCount": 0,
+        "precisionAtK": 0,
+        "recallAtK": 1,
+        "reciprocalRank": 0,
+        "targetCoverage": 1,
+        "averagePrecision": 1,
+        "isSufficient": false,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.7407,
+        "matchedChunks": []
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "NEG-04",
+      "category": "Negative & Partial Support",
+      "style": "Roman Urdu",
+      "query": "kya indus university aeronautical engineering karwati hai?",
+      "expectedStatus": "insufficient_evidence",
+      "retrievalMs": 98,
+      "generationMs": 0,
+      "durationMs": 98,
+      "retrieval": {
+        "queryId": "NEG-04",
+        "k": 5,
+        "chunkCount": 0,
+        "precisionAtK": 0,
+        "recallAtK": 1,
+        "reciprocalRank": 0,
+        "targetCoverage": 1,
+        "averagePrecision": 1,
+        "isSufficient": false,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6136,
+        "matchedChunks": []
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "NEG-05",
+      "category": "Negative & Partial Support",
+      "style": "Natural English",
+      "query": "Does Indus University offer BS Computer Science and Aeronautical Engineering?",
+      "expectedStatus": "partially_supported",
+      "retrievalMs": 107,
+      "generationMs": 0,
+      "durationMs": 107,
+      "retrieval": {
+        "queryId": "NEG-05",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.2,
+        "recallAtK": 1,
+        "reciprocalRank": 0.3333333333333333,
+        "targetCoverage": 1,
+        "averagePrecision": 0.3333333333333333,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6687,
+        "matchedChunks": [
+          {
+            "rank": 3,
+            "id": "fcit-php-chunk-7",
+            "url": "https://www.indus.edu.pk/fcit.php",
+            "similarity": 0.6687,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "NEG-06",
+      "category": "Negative & Partial Support",
+      "style": "Natural English",
+      "query": "Can I get an admission fee waiver through the Bill Gates Pakistan Scholarship?",
+      "expectedStatus": "insufficient_evidence",
+      "retrievalMs": 106,
+      "generationMs": 0,
+      "durationMs": 106,
+      "retrieval": {
+        "queryId": "NEG-06",
+        "k": 5,
+        "chunkCount": 0,
+        "precisionAtK": 0,
+        "recallAtK": 1,
+        "reciprocalRank": 0,
+        "targetCoverage": 1,
+        "averagePrecision": 1,
+        "isSufficient": false,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.7412,
+        "matchedChunks": []
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "NEG-07",
+      "category": "Negative & Partial Support",
+      "style": "Roman Urdu",
+      "query": "kya indus university mein LLB law degree offer hoti hai?",
+      "expectedStatus": "insufficient_evidence",
+      "retrievalMs": 81,
+      "generationMs": 0,
+      "durationMs": 81,
+      "retrieval": {
+        "queryId": "NEG-07",
+        "k": 5,
+        "chunkCount": 0,
+        "precisionAtK": 0,
+        "recallAtK": 1,
+        "reciprocalRank": 0,
+        "targetCoverage": 1,
+        "averagePrecision": 1,
+        "isSufficient": false,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6123,
+        "matchedChunks": []
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "NEG-08",
+      "category": "Negative & Partial Support",
+      "style": "Natural English",
+      "query": "Does Indus offer DPT and BDS Dentistry?",
+      "expectedStatus": "partially_supported",
+      "retrievalMs": 77,
+      "generationMs": 0,
+      "durationMs": 77,
+      "retrieval": {
+        "queryId": "NEG-08",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.4,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 2,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6747,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "fhms-php-chunk-6",
+            "url": "https://www.indus.edu.pk/fhms.php",
+            "similarity": 0.5816,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "fhms-php-chunk-7",
+            "url": "https://www.indus.edu.pk/fhms.php",
+            "similarity": 0.6747,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "NEG-09",
+      "category": "Negative & Partial Support",
+      "style": "Natural English",
+      "query": "What is the syllabus for the Master of Space Architecture program?",
+      "expectedStatus": "insufficient_evidence",
+      "retrievalMs": 100,
+      "generationMs": 0,
+      "durationMs": 100,
+      "retrieval": {
+        "queryId": "NEG-09",
+        "k": 5,
+        "chunkCount": 0,
+        "precisionAtK": 0,
+        "recallAtK": 1,
+        "reciprocalRank": 0,
+        "targetCoverage": 1,
+        "averagePrecision": 1,
+        "isSufficient": false,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.4136,
+        "matchedChunks": []
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "NEG-10",
+      "category": "Negative & Partial Support",
+      "style": "Natural English",
+      "query": "Compare BS Software Engineering at Indus with the Oxford University campus",
+      "expectedStatus": "partially_supported",
+      "retrievalMs": 93,
+      "generationMs": 0,
+      "durationMs": 93,
+      "retrieval": {
+        "queryId": "NEG-10",
+        "k": 5,
+        "chunkCount": 8,
+        "precisionAtK": 0.2,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 1,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6323,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "fcit-php-chunk-7",
+            "url": "https://www.indus.edu.pk/fcit.php",
+            "similarity": 0.6323,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "LNG-01",
+      "category": "Linguistic Diversity",
+      "style": "Roman Urdu",
+      "query": "bscs ki total fees kitni hai aur inter me kitne percent chahiye?",
+      "expectedStatus": "supported",
+      "retrievalMs": 113,
+      "generationMs": 0,
+      "durationMs": 113,
+      "retrieval": {
+        "queryId": "LNG-01",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 1,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 2.5,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.7401,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "fee-php-chunk-14",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.7401,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "fee-php-chunk-12",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.5416,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "criteria-php-chunk-8",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5667,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 4,
+            "id": "fee-php-chunk-13",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.6434,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 5,
+            "id": "criteria-php-chunk-7",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.5381,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "LNG-02",
+      "category": "Linguistic Diversity",
+      "style": "Roman Urdu",
+      "query": "kya evening classes available hain masters programs k liye?",
+      "expectedStatus": "supported",
+      "retrievalMs": 103,
+      "generationMs": 0,
+      "durationMs": 103,
+      "retrieval": {
+        "queryId": "LNG-02",
+        "k": 5,
+        "chunkCount": 0,
+        "precisionAtK": 0,
+        "recallAtK": 0,
+        "reciprocalRank": 0,
+        "targetCoverage": 0,
+        "averagePrecision": 0,
+        "isSufficient": false,
+        "sufficiencyCorrect": false,
+        "evidenceRetrieved": false,
+        "topSimilarity": 0.4763,
+        "matchedChunks": []
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "LNG-03",
+      "category": "Linguistic Diversity",
+      "style": "Roman Urdu",
+      "query": "admission form kahan jama karwana hota hai?",
+      "expectedStatus": "supported",
+      "retrievalMs": 72,
+      "generationMs": 0,
+      "durationMs": 72,
+      "retrieval": {
+        "queryId": "LNG-03",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.2,
+        "recallAtK": 1,
+        "reciprocalRank": 0.2,
+        "targetCoverage": 0.5,
+        "averagePrecision": 0.1,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.8008,
+        "matchedChunks": [
+          {
+            "rank": 5,
+            "id": "criteria-php-chunk-0",
+            "url": "https://www.indus.edu.pk/criteria.php",
+            "similarity": 0.649,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "LNG-04",
+      "category": "Linguistic Diversity",
+      "style": "Roman Urdu",
+      "query": "DPT ki timing aur shift kya hoti hai?",
+      "expectedStatus": "supported",
+      "retrievalMs": 104,
+      "generationMs": 0,
+      "durationMs": 104,
+      "retrieval": {
+        "queryId": "LNG-04",
+        "k": 5,
+        "chunkCount": 4,
+        "precisionAtK": 0.2,
+        "recallAtK": 1,
+        "reciprocalRank": 0.5,
+        "targetCoverage": 0.5,
+        "averagePrecision": 0.25,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.5342,
+        "matchedChunks": [
+          {
+            "rank": 2,
+            "id": "fhms-php-chunk-7",
+            "url": "https://www.indus.edu.pk/fhms.php",
+            "similarity": 0.5125,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "LNG-05",
+      "category": "Linguistic Diversity",
+      "style": "Colloquial English",
+      "query": "how much i need to pay at the time of admission for bscs?",
+      "expectedStatus": "supported",
+      "retrievalMs": 107,
+      "generationMs": 0,
+      "durationMs": 107,
+      "retrieval": {
+        "queryId": "LNG-05",
+        "k": 5,
+        "chunkCount": 3,
+        "precisionAtK": 0.2,
+        "recallAtK": 1,
+        "reciprocalRank": 0.3333333333333333,
+        "targetCoverage": 1,
+        "averagePrecision": 0.3333333333333333,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.5195,
+        "matchedChunks": [
+          {
+            "rank": 3,
+            "id": "fee-php-chunk-14",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.5161,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "LNG-06",
+      "category": "Linguistic Diversity",
+      "style": "Short Query",
+      "query": "bba credit hours",
+      "expectedStatus": "supported",
+      "retrievalMs": 88,
+      "generationMs": 0,
+      "durationMs": 88,
+      "retrieval": {
+        "queryId": "LNG-06",
+        "k": 5,
+        "chunkCount": 3,
+        "precisionAtK": 0.2,
+        "recallAtK": 1,
+        "reciprocalRank": 0.3333333333333333,
+        "targetCoverage": 1,
+        "averagePrecision": 0.3333333333333333,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6011,
+        "matchedChunks": [
+          {
+            "rank": 3,
+            "id": "fee-php-chunk-13",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.5049,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "LNG-07",
+      "category": "Linguistic Diversity",
+      "style": "Colloquial English",
+      "query": "is indus degree valid for foreign study or hec attested?",
+      "expectedStatus": "supported",
+      "retrievalMs": 89,
+      "generationMs": 0,
+      "durationMs": 89,
+      "retrieval": {
+        "queryId": "LNG-07",
+        "k": 5,
+        "chunkCount": 0,
+        "precisionAtK": 0,
+        "recallAtK": 0,
+        "reciprocalRank": 0,
+        "targetCoverage": 0,
+        "averagePrecision": 0,
+        "isSufficient": false,
+        "sufficiencyCorrect": false,
+        "evidenceRetrieved": false,
+        "topSimilarity": 0.6589,
+        "matchedChunks": []
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "LNG-08",
+      "category": "Linguistic Diversity",
+      "style": "Roman Urdu",
+      "query": "scholarship lene k liye kitne marks hone chahiye?",
+      "expectedStatus": "supported",
+      "retrievalMs": 104,
+      "generationMs": 0,
+      "durationMs": 104,
+      "retrieval": {
+        "queryId": "LNG-08",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.8,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 4,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.7116,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "fee-php-chunk-0",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.6062,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "fee-php-chunk-3",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.6885,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 3,
+            "id": "fee-php-chunk-5",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.5982,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 4,
+            "id": "fee-php-chunk-7",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.6552,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "LNG-09",
+      "category": "Linguistic Diversity",
+      "style": "Short Query",
+      "query": "dpt fees",
+      "expectedStatus": "supported",
+      "retrievalMs": 87,
+      "generationMs": 0,
+      "durationMs": 87,
+      "retrieval": {
+        "queryId": "LNG-09",
+        "k": 5,
+        "chunkCount": 5,
+        "precisionAtK": 0.6,
+        "recallAtK": 1,
+        "reciprocalRank": 1,
+        "targetCoverage": 1,
+        "averagePrecision": 2.6,
+        "isSufficient": true,
+        "sufficiencyCorrect": true,
+        "evidenceRetrieved": true,
+        "topSimilarity": 0.6938,
+        "matchedChunks": [
+          {
+            "rank": 1,
+            "id": "fee-php-chunk-12",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.5221,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 2,
+            "id": "fee-php-chunk-14",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.6896,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          },
+          {
+            "rank": 5,
+            "id": "fee-php-chunk-10",
+            "url": "https://www.indus.edu.pk/fee.php",
+            "similarity": 0.6938,
+            "isUrlMatch": true,
+            "isChunkMatch": null
+          }
+        ]
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    },
+    {
+      "id": "LNG-10",
+      "category": "Linguistic Diversity",
+      "style": "Roman Urdu",
+      "query": "kiya library me internet aur computer use kar sakte hain?",
+      "expectedStatus": "supported",
+      "retrievalMs": 87,
+      "generationMs": 0,
+      "durationMs": 87,
+      "retrieval": {
+        "queryId": "LNG-10",
+        "k": 5,
+        "chunkCount": 0,
+        "precisionAtK": 0,
+        "recallAtK": 0,
+        "reciprocalRank": 0,
+        "targetCoverage": 0,
+        "averagePrecision": 0,
+        "isSufficient": false,
+        "sufficiencyCorrect": false,
+        "evidenceRetrieved": false,
+        "topSimilarity": 0.383,
+        "matchedChunks": []
+      },
+      "answer": null,
+      "isError": false,
+      "isTimeout": false,
+      "error": null
+    }
+  ]
+}

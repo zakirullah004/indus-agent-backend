@@ -1,0 +1,51 @@
+{
+  "name": "indus-rag-backend",
+  "version": "1.0.0",
+  "description": "Backend RAG pipeline and API for Indus University official website text content",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "node --test tests/**/*.test.js",
+    "test:unit": "node --test tests/unit/**/*.test.js",
+    "test:integration": "node --test tests/integration/**/*.test.js",
+    "test:retrieval": "node src/retrieval/runRetrievalTest.js",
+    "benchmark:generation": "node src/generation/runGenerationBenchmark.js",
+    "benchmark:comprehensive": "node tests/benchmark/runners/runFullBenchmark.js",
+    "benchmark:retrieval": "node tests/benchmark/runners/runFullBenchmark.js --mode=retrieval",
+    "benchmark:full": "node tests/benchmark/runners/runFullBenchmark.js --mode=full",
+    "benchmark:multi-turn": "node tests/benchmark/runners/runMultiTurnBenchmark.js",
+    "crawl": "node src/crawler/runCrawler.js",
+    "build:chunks": "node src/chunking/runChunker.js",
+    "chroma:start": "chroma run --path ./data/chromadb --port 8000",
+    "build:embeddings": "node src/embeddings/generateEmbeddings.js",
+    "index:chunks": "node src/vectorstore/indexChunks.js",
+    "index": "node src/vectorstore/indexChunks.js",
+    "index:clean": "node src/vectorstore/indexChunks.js --clean"
+  },
+  "keywords": [
+    "rag",
+    "chatbot",
+    "indus-university",
+    "express",
+    "vector-search",
+    "crawler"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@xenova/transformers": "^2.17.2",
+    "cheerio": "^1.2.0",
+    "chromadb": "^3.5.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.7.5",
+    "mongodb": "^7.9.1",
+    "ws": "^8.22.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
